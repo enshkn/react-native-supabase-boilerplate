@@ -9,9 +9,9 @@ This repository uses a single-context documentation layout.
 
 ## Current state
 
-- `CONTEXT.md` does not exist yet.
+- `CONTEXT.md` exists at the repository root and is the preferred repo-level context document.
 - `docs/adr/` does not exist yet.
-- Until they are added, agent skills should use `README.md`, accepted PRDs, and implementation plans as the working source of domain language and architecture decisions.
+- Until ADRs are added, agent skills should use `CONTEXT.md`, `README.md`, accepted PRDs, and implementation plans as the working source of domain language and architecture decisions.
 
 ## Consumer rules
 
