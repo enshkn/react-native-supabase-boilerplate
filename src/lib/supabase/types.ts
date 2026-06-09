@@ -1,0 +1,35 @@
+export type Json = string | number | boolean | null | { [key: string]: Json | undefined } | Json[];
+
+export type Database = {
+  public: {
+    Tables: {
+      notes: {
+        Row: {
+          id: string;
+          user_id: string;
+          title: string;
+          created_at: string;
+        };
+        Insert: {
+          id?: string;
+          user_id?: string;
+          title: string;
+          created_at?: string;
+        };
+        Update: {
+          id?: string;
+          user_id?: string;
+          title?: string;
+          created_at?: string;
+        };
+        Relationships: [];
+      };
+    };
+    Functions: {
+      get_notes_count: {
+        Args: Record<PropertyKey, never>;
+        Returns: number;
+      };
+    };
+  };
+};

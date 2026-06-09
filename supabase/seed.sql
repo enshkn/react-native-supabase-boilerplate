@@ -1,0 +1,2 @@
+-- Intentionally left empty for the Boilerplate's local Supabase profile.
+-- Notes are user-owned and are expected to be created through authenticated flows.
